@@ -1,0 +1,8 @@
+{
+  "name": "Remix: AnonCall - Anonymous Real-time Communication",
+  "description": "A secure, anonymous communication platform for instant messaging, voice, and video calls without registration.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
